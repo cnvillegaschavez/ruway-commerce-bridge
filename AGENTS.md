@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+- Keep the Ruwaytech RabbitMQ client as a standalone .NET project under `integrations/ruwaytech-bus`, separate from the TanStack web app, because it has a distinct runtime and deployment.
